@@ -17,7 +17,7 @@ const CONFIG = {
     "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFlemVwZ25ueWt4cWl0emhobWVuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODc2MDUwNTYsImV4cCI6MjEwMzE4MTA1Nn0.Ds9Vhp0ula5JxH5mZ-YVoEWQji2bNXuuzGYo_lInwDI",
 
   // Paystack PUBLIC key. The secret key belongs in the edge function only.
-  PAYSTACK_PUBLIC_KEY: "pk_test_ff0237e9794e7df1ee1eb065cfcfa8d486ddeaca",
+  PAYSTACK_PUBLIC_KEY: "pk_live_5bf43f6f175e379b1a6b831f0181e8dc4e37c895",
 
   // Deployed from the Supabase dashboard. See supabase/functions/paystack-verify.
   PAYSTACK_VERIFY_ENDPOINT: "https://aezepgnnykxqitzhhmen.supabase.co/functions/v1/paystack-verify",
